@@ -251,3 +251,4 @@ npm/@midnight-ntwrk/compact-js@3.0.2
 docker/indexer-standalone:4.4.200-rc.1
 docker/proof-server:10.0.0-rc.0
 npm/@midnight-ntwrk/compact-runtime@0.22.0-rc.0
+npm/@midnight-ntwrk/compact-runtime@0.22.0
